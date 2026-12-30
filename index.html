@@ -4,6 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>قصائد.عزة سالم</title>
+<meta name="description" content="أعمال عزة سالم، شاعرة وقاصّة مصرية، وخدمات الكتابة العربية والتحرير والتدقيق اللغوي.">
 <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Tajawal:wght@300;400;500;700&display=swap" rel="stylesheet">
 <style>
 :root {
@@ -242,6 +243,23 @@ footer span { color:var(--gold); opacity:0.4; }
 
 @keyframes fadeUp { from { opacity:0; transform:translateY(28px); } to { opacity:1; transform:translateY(0); } }
 @keyframes fadeIn { from { opacity:0; } to { opacity:1; } }
+
+/* Professional portfolio additions */
+.portfolio-cta { display:flex; gap:.75rem; justify-content:center; flex-wrap:wrap; margin:1.8rem auto 0; }
+.portfolio-cta a { text-decoration:none; color:var(--paper); border:1px solid rgba(201,151,58,.55); border-radius:3px; padding:.8rem 1.5rem; font-weight:700; font-size:.95rem; transition:background .2s,color .2s; }
+.portfolio-cta a.primary { background:var(--gold); color:var(--ink); }
+.portfolio-cta a:hover,.portfolio-cta a:focus-visible { background:var(--gold-light); color:var(--ink); }
+.portfolio-proof { display:flex; flex-wrap:wrap; gap:.5rem 1.5rem; justify-content:center; color:var(--gold-light); font-size:.9rem; margin:1.15rem auto 0; }
+.portfolio-proof span { padding:.25rem .5rem; }
+.work-services { padding:5rem 1.5rem; position:relative; scroll-margin-top:85px; }
+.work-intro { max-width:720px; margin:0 auto 2rem; text-align:center; color:rgba(245,237,224,.78); line-height:1.9; }
+.service-grid { max-width:1000px; margin:0 auto; display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:1rem; }
+.service-card { border:1px solid rgba(201,151,58,.3); padding:1.55rem; background:rgba(201,151,58,.035); border-radius:4px; }
+.service-card .service-num { color:var(--gold); font-size:.8rem; }
+.service-card h3 { font-family:'Amiri',serif; color:var(--paper); font-size:1.45rem; margin:.45rem 0; }
+.service-card p { color:rgba(245,237,224,.72); font-size:.95rem; line-height:1.8; }
+@media(max-width:600px){ .service-grid { grid-template-columns:1fr; } .work-services { padding:3.5rem 1.1rem; } .portfolio-proof { gap:.2rem; font-size:.78rem; } }
+
 </style>
 </head>
 <body>
@@ -252,7 +270,7 @@ footer span { color:var(--gold); opacity:0.4; }
 <nav>
   <div class="nav-logo">قصائد.عزة سالم</div>
   <ul class="nav-links">
-    <li><a href="#about">عن الصفحة</a></li>
+    <li><a href="#services">خدمات الكتابة</a></li>
     <li><a href="#author">الشاعرة</a></li>
     <li><a href="#books">الكتب</a></li>
     <li><a href="#poems">أبيات</a></li>
@@ -268,13 +286,16 @@ footer span { color:var(--gold); opacity:0.4; }
     <div class="hero-ring"></div>
   </div>
   <div class="hero-content">
-    <p class="hero-tagline">✦ شعر وأدب عربي ✦</p>
+    <p class="hero-tagline">✦ كتابة وأدب وشعر عربي ✦</p>
     <h1 class="hero-title">قصائد<br><span>عزة سالم</span></h1>
+    <p class="hero-tagline" style="letter-spacing:0; margin:1rem auto 0;">كاتبة ومؤلفة وشاعرة مصرية</p>
     <div class="hero-divider"></div>
     <p class="hero-verse">
       حروفٌ صيغت بمداد روحي<br>
       كلماتٍ تُنقشت على ضفاف القلب بكل الصدق
     </p>
+    <div class="portfolio-proof"><span>٤ كتب فردية</span><span>مشاركة في كتاب جماعي</span><span>خبرة في الصحافة</span></div>
+    <div class="portfolio-cta"><a class="primary" href="#services">خدمات الكتابة</a><a href="#books">تصفّح أعمالي</a></div>
   </div>
 </section>
 
@@ -283,7 +304,7 @@ footer span { color:var(--gold); opacity:0.4; }
 <!-- AUTHOR -->
 <section class="author-section" id="author">
   <span class="section-label">صاحبة القلم</span>
-  <h2 class="section-title">الشاعرة</h2>
+  <h2 class="section-title">عن الكاتبة</h2>
   <div class="section-rule"></div>
   <div class="author-inner">
     <div class="author-photo-wrap">
@@ -292,7 +313,7 @@ footer span { color:var(--gold); opacity:0.4; }
     </div>
     <div class="author-text">
       <h3 class="author-name">عزة سالم</h3>
-      <p class="author-subtitle">شاعرة وقاصّة مصرية</p>
+      <p class="author-subtitle">كاتبة ومؤلفة وشاعرة مصرية</p>
       <div class="author-rule"></div>
       <div class="author-bio">
         <p>تخرّجت من قسم اللغة العربية بكلية الآداب، جامعة عين شمس.</p>
@@ -311,10 +332,26 @@ footer span { color:var(--gold); opacity:0.4; }
 
 <div class="ornament-divider">✦ ✦ ✦</div>
 
+
+<section class="work-services" id="services">
+  <span class="section-label">الكلمة مهنتي</span>
+  <h2 class="section-title">خدمات الكتابة العربية</h2>
+  <div class="section-rule"></div>
+  <p class="work-intro">أكتب بأسلوب عربي سليم، وأعمل على صياغة الأفكار بما يناسب الجمهور والغرض من النص، مع العناية بجمال اللغة ووضوح المعنى.</p>
+  <div class="service-grid">
+    <article class="service-card"><span class="service-num">٠١</span><h3>كتابة المقالات والمحتوى</h3><p>مقالات ثقافية وأدبية ومحتوى عربي واضح يناسب المواقع والمدونات والمنصات الرقمية.</p></article>
+    <article class="service-card"><span class="service-num">٠٢</span><h3>الكتابة الإبداعية</h3><p>قصص قصيرة ونصوص أدبية وخواطر بأسلوب يعبّر عن الفكرة ويصل إلى القارئ.</p></article>
+    <article class="service-card"><span class="service-num">٠٣</span><h3>التدقيق اللغوي</h3><p>مراجعة سلامة الإملاء والنحو وعلامات الترقيم مع الحفاظ على صوت الكاتب ومعنى النص.</p></article>
+    <article class="service-card"><span class="service-num">٠٤</span><h3>التحرير وإعادة الصياغة</h3><p>تنقيح المقالات والنصوص والمخطوطات لتحسين ترابطها ووضوحها وجودة أسلوبها.</p></article>
+  </div>
+  <div class="portfolio-cta"><a class="primary" href="#contact">تواصل بشأن مشروعك</a><a href="#poems">نماذج من كتاباتي</a></div>
+</section>
+<div class="ornament-divider">✦ ✦ ✦</div>
+
 <!-- BOOKS -->
 <section class="books" id="books">
   <span class="section-label">إصداراتي</span>
-  <h2 class="section-title">الكتب</h2>
+  <h2 class="section-title">كتب وأعمال أدبية</h2>
   <div class="section-rule"></div>
   <div class="books-grid">
 
@@ -411,7 +448,7 @@ footer span { color:var(--gold); opacity:0.4; }
 
 <!-- CONTACT -->
 <section class="contact" id="contact">
-  <span class="section-label">تواصل معنا</span>
+  <span class="section-label">للتعاون وطلبات الكتابة أو الكتب</span>
   <h2 class="section-title">تواصل</h2>
   <div class="section-rule"></div>
   <div class="contact-inner">
